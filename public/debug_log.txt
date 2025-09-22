@@ -1,0 +1,154 @@
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-31
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-31
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => complete course
+    [type] => long-term
+    [startDate] => 2025-01-21
+    [targetDate] => 2025-01-22
+    [milestones] => sa
+    [description] => szza
+)
+Array
+(
+    [name] => 
+    [type] => short-term
+    [startDate] => 
+    [targetDate] => 
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => short-term
+    [startDate] => 
+    [targetDate] => 
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-10
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-10
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-10
+    [targetDate] => 2025-01-30
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-03
+    [targetDate] => 2025-01-08
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-03
+    [targetDate] => 2025-01-08
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-09
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => 
+    [type] => short-term
+    [startDate] => 
+    [targetDate] => 
+    [milestones] => 
+    [description] => 
+)
+Invalid Input Data:
+Array
+(
+    [name] => 
+    [type] => short-term
+    [startDate] => 
+    [targetDate] => 
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-08
+    [milestones] => 
+    [description] => 
+)
+Array
+(
+    [name] => developer
+    [type] => long-term
+    [startDate] => 2025-01-02
+    [targetDate] => 2025-01-08
+    [milestones] => 
+    [description] => 
+)
+Incoming Data: Array
+(
+    [name] => developer
+    [type] => short-term
+    [startDate] => 2025-01-08
+    [targetDate] => 2025-01-24
+    [milestones] => 
+    [description] => 
+)
+Incoming Data: Array
+(
+    [name] => developer
+    [type] => short-term
+    [startDate] => 2025-01-03
+    [targetDate] => 2025-01-07
+    [milestones] => 
+    [description] => 
+)

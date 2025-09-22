@@ -1,0 +1,5 @@
+[02-Jan-2025 12:29:05 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'start_date' in 'field list' in D:\Developments\automation\student growth\public\goal_tracking.php:54
+Stack trace:
+#0 D:\Developments\automation\student growth\public\goal_tracking.php(54): mysqli->prepare('INSERT INTO goa...')
+#1 {main}
+  thrown in D:\Developments\automation\student growth\public\goal_tracking.php on line 54

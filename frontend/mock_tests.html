@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Test Generator</title>
+    <link rel="stylesheet" href="../assets/css/mock_tests.css">
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WBFWK6GJ');</script>
+    <!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBFWK6GJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header>
+        <h1>Mock Test Generator</h1>
+    </header>
+    <section id="input-section">
+        <h2>Enter Test Details</h2>
+        <form id="test-form">
+            <label>Your Name: <input type="text" id="name" required></label>
+            <label>Subject Name: <input type="text" id="subject" required></label>
+            <label>Difficulty Level: 
+                <select id="level">
+                    <option value="Easy">Easy</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Hard">Hard</option>
+                </select>
+            </label>
+            <label>Number of Questions: <input type="number" id="num-questions" min="1" max="10" required></label>
+            <button type="submit">Start Test</button>
+        </form>
+    </section>
+
+    <section id="test-section" style="display:none;">
+        <h2>Test Questions</h2>
+        <form id="questions-form"></form>
+        <button onclick="submitTest()">Submit Test</button>
+    </section>
+
+    <section id="result-section" style="display:none;">
+        <h2>Test Results</h2>
+        <div id="result"></div>
+    </section>
+
+    <ul class="banner-jus">
+        <li>100% Affordable Expert Care</li>
+        <li>Personalized Treatment Plans</li>
+        <li>Expert Clinicians with a Strong Track Record</li>
+        <li>Shorter Recovery Time</li>
+        <li>Result-Oriented Treatment</li>
+    </ul>
+
+    <script src="../assets/js/mock_tests.js"></script>
+</body>
+</html>

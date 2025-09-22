@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guides</title>
+    <link rel="stylesheet" href="../assets/css/career_guides.css">
+  
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WBFWK6GJ');</script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBFWK6GJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="hero-header">
+        <div class="container">
+            <h1>Find Your Path. Achieve Success.</h1>
+            <p>Unlock your dream career path with personalized recommendations and insights.</p>
+        </div>
+    </header>
+
+    <main class="main-body-container">
+        <section id="input-section" class="form-section">
+            <h2>Enter Your Details</h2>
+            <form id="career-guides-form" onsubmit="feedbacksection()">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="age">Your Age:</label>
+                <input type="number" id="age" placeholder="Enter your age" required>
+
+                <label for="degree">Degree:</label>
+                <input type="text" id="degree" placeholder="Enter your degree" required>
+                
+                <label for="year">Year of Pass Out:</label>
+                <input type="number" id="year" placeholder="Enter your pass-out year" required>
+                
+                <label for="loction">Loction:</label>
+                <input type="text" id="loction" placeholder="Enter your Loction" required>
+
+                <label for="interest">Area of Interest:</label>
+                <input type="text" id="interest" placeholder="E.g., Web Development, Data Science" required>
+
+                <label for="strengths">Strengths:</label>
+                <input type="text" id="strengths" placeholder="E.g., Coding, Problem Solving" required>
+
+                <label for="weakness">Weaknesses:</label>
+                <input type="text" id="weakness" placeholder="Enter your weaknesses" required>
+
+                <label for="jobTitle">Desired Job Title:</label>
+                <input type="text" id="jobTitle" placeholder="E.g., Software Developer" required>
+
+                <button type="submit" class="btn-submit">Get Career Recommendations</button>
+            </form>
+        </section>
+
+        <section id="results-section" class="results-section" style="display:none;">
+            <h2>Career Recommendations</h2>
+            <div id="career-guides-result"></div>
+        </section>
+        <section class="download-section" >
+            <button id="download-doc" style="margin-top: 20px; ">Download Recommendations</button>
+        </section>
+
+        <section id="feedback-section" class="feedback-section" style="display:none;">
+            <h2>We Value Your Feedback</h2>
+            <form id="feedback-form">
+                <label for="helpful">Was this helpful for you?</label>
+                <select id="helpful" required>
+                    <option value="" disabled selected>Select</option>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+        
+                <label for="how-helpful">How was it helpful?</label>
+                <textarea id="how-helpful" placeholder="Explain how this was helpful" required></textarea>
+        
+                <label for="improve">What would you like us to improve?</label>
+                <textarea id="improve" placeholder="Share your suggestions" required></textarea>
+        
+                <label for="additional">Any additional questions or feedback?</label>
+                <textarea id="additional" placeholder="Enter additional feedback or questions"></textarea>
+        
+                <button type="submit" class="btn-submit">Submit Feedback</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Career Growth. All rights reserved.</p>
+    </footer>
+
+    <script src="../assets/js/career_guides.js"></script>
+</body>
+</html>

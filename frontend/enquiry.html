@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shape Your Future, Build Your Dream Career!</title>
+    <link rel="stylesheet" href="../assets/css/enquiry.css">
+    <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WBFWK6GJ');</script>
+    <!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBFWK6GJ"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <h1>Shape Your Future, Build Your Dream Career!</h1>
+    <p>Discover personalized career insights, actionable steps, and expert guidance to achieve your dream job faster than ever.</p>
+    <div class="enquiry-container">
+        <div class="enquiry-header">
+            <h2>Career Guide Tool</h2>
+            <p>Let us guide you to the right career path</p>
+        </div>
+        <div class="enquiry-form">
+            <form id="enquiry-form" onsubmit="onsubmitform()">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number (Optional):</label>
+                <input type="text" id="phone" name="phone" placeholder="Enter your phone number">
+
+                <button type="submit" class="btn-enquiry">Submit</button>
+            </form>
+        </div>
+        <div id="success-message" style="display: none;">
+            <h3>Thank you for your enquiry!</h3>
+            <p>We will get back to you soon.</p>
+        </div>
+    </div>
+
+    <script src="../assets/js/enquiry.js"></script>
+
+    <script>
+        function onsubmitform() {
+            document.querySelector(".btn-enquiry").style.cursor = "not-allowed";
+        }
+    </script>
+</body>
+</html>
